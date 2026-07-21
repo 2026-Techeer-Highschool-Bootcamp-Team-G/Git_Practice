@@ -4,9 +4,9 @@
 """
 
 # 팀원3 정보 (수정해주세요!)
-NAME = "팀원3"
-ROLE = "역할을 입력하세요"
-HOBBY = "취미를 입력하세요"
+NAME = "이수연"
+ROLE = "팀원"
+HOBBY = "축구하기"
 
 
 def introduce():
