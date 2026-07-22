@@ -6,7 +6,7 @@
 # 팀원1 정보 (수정해주세요!)
 NAME = "Michael"
 ROLE = "멘토"
-HOBBY = "개발 멘토링하기"
+HOBBY = "개발 하기"
 
 
 def introduce():
