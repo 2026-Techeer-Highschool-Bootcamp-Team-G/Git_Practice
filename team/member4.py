@@ -4,11 +4,11 @@
 """
 
 # 팀원4 정보 (수정해주세요!)
-NAME = "팀원4"
-ROLE = "역할을 입력하세요"
-HOBBY = "취미를 입력하세요"
+NAME = "백은비"
+ROLE = "리더"
+HOBBY = "과학, 개발"
 
-
+햐
 def introduce():
     """자기소개 반환"""
     return f"{NAME} ({ROLE}) - 취미: {HOBBY}"
